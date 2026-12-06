@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Vote</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav><strong>Urna</strong> <a href="/">Home</a> <a href="/vote">Vote</a> <a href="/results">Results</a> <a href="/parties">Parties</a></nav>
+
+    <h1>Cast your vote</h1>
+    <form action="/vote" method="post">
+        <p>
+            <label for="party">Which party would you vote for?</label><br>
+            <select id="party" name="party" required>
+                <option value="">Choose a party</option>
+                <%- partyOptions %>
+            </select>
+        </p>
+        <p>
+            <label for="region">Where do you live?</label><br>
+            <select id="region" name="region" required>
+                <option value="">Choose a region</option>
+                <%- regionOptions %>
+            </select>
+        </p>
+        <p>
+            <label for="ageGroup">Age group</label><br>
+            <select id="ageGroup" name="ageGroup" required>
+                <option value="">Choose an age group</option>
+                <%- ageOptions %>
+            </select>
+        </p>
+        <p>
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Vote">
+        </p>
+    </form>
+</body>
+</html>

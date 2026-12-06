@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Results</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav><strong>Urna</strong> <a href="/">Home</a> <a href="/vote">Vote</a> <a href="/results">Results</a> <a href="/parties">Parties</a></nav>
+
+    <h1>Results</h1>
+    <p><strong>Total votes: </strong><%= total %></p>
+
+    <h2>Most likely outcome</h2>
+    <p class="outcome"><%= outcome %></p>
+
+    <%- table %>
+
+    <p><em>Parties with less than 3% of the votes get no seats. 176 seats are needed for an absolute majority.</em></p>
+</body>
+</html>
